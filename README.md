@@ -6,7 +6,7 @@
 
 - 🌱 I’m currently learning everything — especially AI and backend development.
 - 👯 I’m looking to collaborate with other content creators.
-- 🥅 2025 Goals: Dive deeper into Web3, APIs, and Machine Learning.
+- 🥅 2026 Goals: Dive deeper into Web3, APIs, and Machine Learning.
 - ⚡ Fun fact: I love coding, playing games, and watching anime + Netflix series.
 
 ---
