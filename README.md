@@ -2,7 +2,13 @@
 
 **Mingalarpar!** I’m Paing Swan Pyae. I build backend services in Java and Spring Boot and help ship them to Kubernetes. I’m also a student, and I enjoy teaching my friends what I learn along the way. よろしくお願いします 🙇
 
-[LinkedIn](https://www.linkedin.com/in/paing-swan-pyae-a29495270) · [GitHub](https://github.com/AncientYoshi) · [X](https://twitter.com/Yuno_Pai) · [Instagram](https://instagram.com/pai_swan_pyae) · [Facebook](https://www.facebook.com/profile.php?id=100044842277654)
+<p>
+  <a href="https://www.linkedin.com/in/paing-swan-pyae-a29495270"><img src="./linkedin.png" alt="" height="22" align="absmiddle"> LinkedIn</a> &nbsp;
+  <a href="https://github.com/AncientYoshi"><img src="./assets/stack/github.svg" alt="" height="22" align="absmiddle"> GitHub</a> &nbsp;
+  <a href="https://twitter.com/Yuno_Pai"><img src="./x.png" alt="" height="22" align="absmiddle"> X</a> &nbsp;
+  <a href="https://instagram.com/pai_swan_pyae"><img src="./instagram.png" alt="" height="22" align="absmiddle"> Instagram</a> &nbsp;
+  <a href="https://www.facebook.com/profile.php?id=100044842277654"><img src="./facebook.png" alt="" height="22" align="absmiddle"> Facebook</a>
+</p>
 
 ## My work stack
 
