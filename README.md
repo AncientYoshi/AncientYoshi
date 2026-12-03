@@ -1,66 +1,30 @@
-# Hi there and Mingalarpar, I'm Paing Swan Pyae!  
-**Yoroshiku onegaishimasu 🙇 よろしくお願いします。**  
-**GitHub:** [AncientYoshi](https://github.com/AncientYoshi)
+![Paing Swan Pyae, backend developer working with Java, Spring Boot, and Kubernetes](./profile-banner.png)
 
-## I'm a student, backend developer, and sometimes a teacher to my friends.
+**Mingalarpar!** I’m Paing Swan Pyae. I build backend services in Java and Spring Boot and help ship them to Kubernetes. I’m also a student, and I enjoy teaching my friends what I learn along the way. よろしくお願いします 🙇
 
-- 🌱 I’m currently learning everything — especially AI and backend development.
-- 👯 I’m looking to collaborate with other content creators.
-- 🥅 2026 Goals: Dive deeper into Web3, APIs, and Machine Learning.
-- ⚡ Fun fact: I love coding, playing games, and watching anime + Netflix series.
+[LinkedIn](https://www.linkedin.com/in/paing-swan-pyae-a29495270) · [GitHub](https://github.com/AncientYoshi) · [X](https://twitter.com/Yuno_Pai) · [Instagram](https://instagram.com/pai_swan_pyae) · [Facebook](https://www.facebook.com/profile.php?id=100044842277654)
 
----
+## My work stack
 
-### 📫 Connect with me
+| Area | What I use |
+| :--- | :--- |
+| **Backend** | Java · Spring Boot · Spring MVC · Spring Security |
+| **APIs** | REST · OpenAPI / Swagger UI · OAuth 2.0 |
+| **Data** | PostgreSQL · MyBatis · Redis |
+| **Build & delivery** | Maven · GitHub Actions · Docker |
+| **Deployment** | Kubernetes · Kustomize · Linux |
 
-<p align="left">
-  <a href="https://www.facebook.com/profile.php?id=100044842277654&mibextid=b06tZ0">
-    <img src="facebook.png" alt="Facebook" width="40"/>
-  </a>
-  <a href="https://twitter.com/Yuno_Pai?t=6OSuxquECtplY6aCfUnpIA&s=09">
-    <img src="x.png" alt="Twitter" width="40"/>
-  </a>
-  <a href="https://www.linkedin.com/in/paing-swan-pyae-a29495270">
-    <img src="linkedin.png" alt="LinkedIn" width="40"/>
-  </a>
-  <a href="https://instagram.com/pai_swan_pyae?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D">
-    <img src="instagram.png" alt="Instagram" width="40"/>
-  </a>
-</p>
+I also work with Python (Django and Flask), JavaScript, HTML, CSS, MySQL, and SQLite. Git, GitHub, and VS Code are part of my toolkit.
 
----
+## Outside work
 
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" alt="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
-  <img src="python.png" width="50" alt="Python"/>
-  <img src="flask.png" width="50" alt="Flask"/>
-  <img src="django.png" width="50" alt="Django"/>
-  <img src="sqlite.png" width="50" alt="SQLite"/>
-  <img src="linux.png" width="50" alt="Linux"/>
-  <img src="javascript-1.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="mysql-3.svg" width="40" height="40" alt="MySQL"/>
-  <img src="https://user-images.githubusercontent.com/3369400/139447912-e0f43f33-6d9f-45f8-be46-2df5bbc91289.png" width="40" alt="GitHub"/>
-</p>
-
----
-
-### 📊 Top Languages (My Tech Stack)
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AncientYoshi&layout=compact&theme=tokyonight&langs_count=8" alt="Top Languages Chart" />
-</div>
-
----
+I’m exploring AI, machine learning, and Web3, and I’d love to collaborate with other developers and content creators. Away from the keyboard, I’m usually playing a game or watching anime or a series on Netflix.
 
 <details>
-  <summary>⚡ GitHub Stats</summary>
+  <summary>GitHub activity and most-used languages</summary>
 
-  <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=AncientYoshi&show_icons=true&hide_border=false&title_color=ff652f&icon_color=FFE400&bg_color=09131B&text_color=ffffff&border_color=0c1a25" alt="AncientYoshi's GitHub Stats" />
-  </div>
+  ![Paing’s GitHub activity](https://github-readme-stats.vercel.app/api?username=AncientYoshi&show_icons=true&theme=transparent&hide_border=true)
+
+  ![Most-used languages in Paing’s public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=AncientYoshi&layout=compact&theme=transparent&hide_border=true&langs_count=8)
 
 </details>
