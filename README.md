@@ -36,8 +36,8 @@ I’m exploring AI, machine learning, and Web3, and I’d love to collaborate wi
 <details>
   <summary>GitHub activity and most-used languages</summary>
 
-  ![Paing’s GitHub activity](https://github-readme-stats.vercel.app/api?username=AncientYoshi&show_icons=true&theme=transparent&hide_border=true)
+  [![Paing’s GitHub activity](https://github-stats-extended.vercel.app/api?username=AncientYoshi&show_icons=true&theme=transparent&hide_border=true)](https://github.com/AncientYoshi#js-contribution-activity)
 
-  ![Most-used languages in Paing’s public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=AncientYoshi&layout=compact&theme=transparent&hide_border=true&langs_count=8)
+  [![Most-used languages in Paing’s public repositories](https://github-stats-extended.vercel.app/api/top-langs/?username=AncientYoshi&layout=compact&theme=transparent&hide_border=true&langs_count=8)](https://github.com/AncientYoshi?tab=repositories)
 
 </details>
